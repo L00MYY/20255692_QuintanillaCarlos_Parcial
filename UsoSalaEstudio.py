@@ -5,6 +5,6 @@ class PrestamoLibro(Recurso):
         super().__init__(identificador, horas_exceso)
         self.factor = alumnosEnCola
 
-    def penalizacion(self):
+    def penalizacion(self)->float:
         multa = self.horas_exceso * self.factor
-        return multa
+        return float(multa)
